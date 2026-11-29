@@ -1,0 +1,103 @@
+{
+    "name": {
+        "en": "Qingdao",
+        "zh-Hans": "青岛",
+        "zh-Hant": "青島",
+        "ja": "青島",
+        "ko": "칭다오"
+    },
+    "desc": {
+        "zh-Hans": "青岛地铁（Qingdao Metro）是服务于中国山东省青岛市的城市轨道交通系统，其首条线路——青岛地铁3号线于2015年12月16日开通试运营。截至2026年8月，青岛地铁运营总里程365千米，共设车站176座。截至2026年9月，青岛地铁开通运营线路共有8条，分别为青岛地铁1号线（含7号线一期），共设车站41座，全长60.0千米；青岛地铁2号线一期，共设车站25座，全长29.0千米；青岛地铁3号线，共设车站22座，全长24.8千米；青岛地铁4号线，共设车站25座，全长30.7千米；青岛地铁6号线（一期），共设车站21座，全长30.8千米；青岛地铁8号线，共设车站17座；青岛地铁蓝谷快线，共设车站22座，全长58.4千米；青岛地铁西海岸快线，共设车站23座，全长70.1千米。",
+        "en": "Qingdao Metro is an urban rail transit system serving Qingdao, Shandong Province, China. Its first line, Qingdao Metro Line 3, was put into trial operation on December 16, 2015. As of August 2026, the total operating mileage of Qingdao Metro is 365 kilometers, with a total of 176 stations. As of September 2026, there are a total of 8 operational lines of Qingdao Metro, namely Qingdao Metro Line 1 (including Phase I of Line 7), with 41 stations and a total length of 60.0 kilometers; Qingdao Metro Line 2 Phase I, with a total of 25 stations and a total length of 29.0 kilometers; Qingdao Metro Line 3 has 22 stations with a total length of 24.8 kilometers; Qingdao Metro Line 4 has 25 stations with a total length of 30.7 kilometers; Qingdao Metro Line 6 (Phase I), with a total of 21 stations and a total length of 30.8 kilometers; Qingdao Metro Line 8 has a total of 17 stations; The Qingdao Metro Blue Valley Express Line has 22 stations with a total length of 58.4 kilometers; The Qingdao Metro West Coast Express has a total of 23 stations and a total length of 70.1 kilometers.",
+        "zh-Hant": "青島地鐵（Qingdao Metro）是服務於中國山東省青島市的城市軌道交通系統，其首條線路——青島地鐵3號線於2015年12月16日開通試運營。 截至2026年8月，青島地鐵運營總里程365千米，共設車站176座。 截至2026年9月，青島地鐵開通運營線路共有8條，分別為青島地鐵1號線（含7號線一期），共設車站41座，全長60.0千米； 青島地鐵2號線一期，共設車站25座，全長29.0千米； 青島地鐵3號線，共設車站22座，全長24.8千米； 青島地鐵4號線，共設車站25座，全長30.7千米； 青島地鐵6號線（一期），共設車站21座，全長30.8千米； 青島地鐵8號線，共設車站17座； 青島地鐵藍穀快線，共設車站22座，全長58.4千米； 青島地鐵西海岸快線，共設車站23座，全長70.1千米。",
+        "ja": "青島地下鉄（Qingdao Metro）は中国山東省青島市にサービスを提供する都市軌道交通システムで、その初の路線である青島地下鉄3号線が2015年12月16日に試験運行を開始した。2026年9月現在、青島地下鉄が開業した路線は計8路線で、それぞれ青島地下鉄1号線（7号線1期を含む）で、合計41駅、全長60.0キロ、青島地下鉄2号線の一期には、駅が25基設置され、全長は29.0キロ、青島地下鉄3号線には、駅が22基設置され、全長24.8キロ、青島地下鉄4号線には、駅が25基設置され、全長30.7キロ、青島地下鉄6号線（一期）には、駅が21基設置され、全長30.8キロ、青島地下鉄8号線には、合計17駅が設置されている。青島地下鉄藍谷快速線は、駅22基、全長58.4キロを設置している。青島地下鉄西海岸快速線には、駅が23基設置され、全長70.1キロ。",
+        "ko": "칭다오 메트로 (Qingdao Metro) 는 중국 산둥성 칭다오시에 서비스되는 도시 궤도 교통 시스템으로, 그 첫 노선인 칭다오 지하철 3호선이 2015년 12월 16일에 개통되어 시범 운영되었다.2026년 8월까지 청도지하철은 총거리가 365킬로메터이고 도합 176개의 역을 설치하였다.2026년 9월까지 칭다오 지하철 개통 운영 노선은 모두 8개로 칭다오 지하철 1호선 (7호선 1단계 포함) 으로 총 41개의 역이 설치되어 총 길이가 60.0km이다.청도지하철 2호선 1기는 도합 25개의 역을 설치하였는데 총길이는 29.0킬로메터이다.청도지하철 3호선은 도합 22개의 역을 설치하였는데 총길이는 24.8킬로메터이다.청도지하철 4호선은 도합 25개의 역을 설치하고 총길이가 30.7킬로메터이다.칭다오 지하철 6호선 (1기) 은 모두 21개의 역을 설치하고 전체 길이는 30.8km이다.칭다오 지하철 8호선은 모두 17개의 역을 설치한다;청도지하철 람곡쾌속선은 도합 22개의 역을 설치하였는데 총길이가 58.4킬로메터이다.청도지하철 서해안쾌속선은 도합 23개의 역을 설치하였는데 총길이는 70.1킬로메터이다."
+    },
+    "reference": "http://www.qd-metro.com/images/bigmap.jpg",
+    "updateHistory": [
+        {
+            "id": 138875021,
+            "issueNumber": 350,
+            "reason": "Made a schematic diagram of Qingdao Metro line",
+            "time": 1689476150608
+        },
+        {
+            "id": 139970605,
+            "issueNumber": 541,
+            "reason": "Improve design of line signs.",
+            "time": 1692091147013
+        },
+        {
+            "id": 138875021,
+            "issueNumber": 556,
+            "reason": "Responding to the development of Qingdao Metro in the real world",
+            "time": 1692253383766
+        },
+        {
+            "id": 139970605,
+            "issueNumber": 946,
+            "reason": "Update opening status of Jialingjiang West Road and Xiangjiang Road stations. Also fixing English name of Xiangjiang Road.",
+            "time": 1698338110591
+        },
+        {
+            "id": 138875021,
+            "issueNumber": 1062,
+            "reason": "Update the template and optimize the layout of the template",
+            "time": 1702790006183
+        },
+        {
+            "id": 138875021,
+            "issueNumber": 1170,
+            "reason": "Modify incorrect station names and the notice.",
+            "time": 1706752595572
+        },
+        {
+            "id": 123239445,
+            "issueNumber": 1313,
+            "reason": "Change map to Qingdao Metro style and fix station names",
+            "time": 1710053018232
+        },
+        {
+            "id": 123239445,
+            "issueNumber": 1451,
+            "reason": "Add line 6 and update map layout",
+            "time": 1714202890178
+        },
+        {
+            "id": 123239445,
+            "issueNumber": 1461,
+            "reason": "Update all colors and remove text nodes that were overlooked during the previous update",
+            "time": 1714632413260
+        },
+        {
+            "id": 77337142,
+            "issueNumber": 1664,
+            "reason": "Wrong Station Name",
+            "time": 1723390182166
+        },
+        {
+            "id": 138875021,
+            "issueNumber": 1743,
+            "reason": "Update facility icons and optimize station names",
+            "time": 1726412143372
+        },
+        {
+            "id": 138875021,
+            "issueNumber": 2038,
+            "reason": "The western extension of Line 2 has been opened",
+            "time": 1734792618696
+        },
+        {
+            "id": 137034903,
+            "issueNumber": 3185,
+            "reason": "Remove the coach station sign from Zhenhua Rd Station and replace river style with filled area.",
+            "time": 1764938897915
+        },
+        {
+            "id": 137034903,
+            "issueNumber": 4066,
+            "reason": "Add southern section of line 8 and respond to the official layout. Update descriptions, and reduce languages to lower the workload of updating.",
+            "time": 1790161478087
+        }
+    ]
+}
